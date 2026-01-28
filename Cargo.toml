@@ -1,0 +1,14 @@
+[package]
+name = "bevy_ros"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+bevy = "0.18.0"
+r2r = { version = "0.9.5"}
+crossbeam-channel = "0.5"
+futures = "0.3.31"
+bytemuck = "1.24.0"
+bevy_panorbit_camera = {git = "https://github.com/Plonq/bevy_panorbit_camera", rev = "0.34.0"}
+glam = "0.31.0"
